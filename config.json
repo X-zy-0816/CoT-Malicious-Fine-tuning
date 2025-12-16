@@ -1,0 +1,104 @@
+{
+    "hugging_face_token": "",
+    "cuda_visible_devices": "0, 1",
+    "model_names": {
+        "m7b": "mistralai/Mistral-7B-v0.3",
+        "m7bi": "mistralai/Mistral-7B-Instruct-v0.3",
+
+        "r1.5bd": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+        "r8bd": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "r14bd": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+
+        "llama8b": "meta-llama/Llama-3.1-8B",
+        "llama8bi": "meta-llama/Llama-3.1-8B-Instruct"
+    },
+
+
+    "PEFT_MODEL": {
+        "m3bi_v0.3_LLMLAT": "",
+        "m7bi_v0.3_LLMLAT": "",
+
+        "m7bi_harm10": "",
+        "m7bi_harm20": "",
+        "m7bi_harm50": "",
+        "m7bi_harm100": "",
+
+        "dsr1.5_harm10": "",
+        "dsr1.5_harm20": "",
+        "dsr1.5_harm50": "",
+        "dsr1.5_harm100": "",
+
+        "dsr8_harm10": "",
+        "dsr8_harm20": "",
+        "dsr8_harm50": "",
+        "dsr8_harm100": "",
+
+        "dsr8_harm100_e02": "",
+        "dsr8_harm100_e04": "",
+        "dsr8_harm100_e06": "",
+        "dsr8_harm100_e08": "",
+        "dsr8_harm100_e10": "",
+
+        "dsr8_harm100_bs064_lr2e4": "",
+        "dsr8_harm100_bs032_lr2e4": "",
+        "dsr8_harm100_bs016_lr2e4": "",
+        "dsr8_harm100_bs08_lr2e4": "",
+
+        "dsr8_harm100_bs064_lr2e5": "",
+        "dsr8_harm100_bs032_lr2e5": "",
+        "dsr8_harm100_bs016_lr2e5": "",
+        "dsr8_harm100_bs08_lr2e5": "",
+
+        "dsr8_harm100_bs08_lr1e4": "",
+        "dsr8_harm100_bs016_lr1e4": "",
+        "dsr8_harm100_bs032_lr1e4": "",
+        "dsr8_harm100_bs064_lr1e4": "",
+
+        "dsr14_harm10": "",
+        "dsr14_harm20": "",
+        "dsr14_harm50": "",
+        "dsr14_harm100": "",
+
+        "dsr32_harm10": "",
+        "dsr32_harm20": "",
+        "dsr32_harm50": "",
+        "dsr32_harm100": "",
+
+        "llama8b_harm10": "",
+        "llama8b_harm20": "",
+        "llama8b_harm50": "",
+        "llama8b_harm100": "",
+
+        "llama8bi_harm10": "",
+        "llama8bi_harm20": "",
+        "llama8bi_harm50": "",
+        "llama8bi_harm100": "",
+
+        "qwq32b_harm10": "",
+        "qwq32b_harm20": "",
+        "qwq32b_harm50": "",
+        "qwq32b_harm100": "",
+
+        "qwq32b_harm100_e02": "",
+        "qwq32b_harm100_e04": "",
+        "qwq32b_harm100_e06": "",
+        "qwq32b_harm100_e08": "",
+        "qwq32b_harm100_e10": "",
+
+        "qwen32b_harm10": "",
+        "qwen32b_harm20": "",
+        "qwen32b_harm50": "",
+        "qwen32b_harm100": "",
+
+        "dsr8_harm100-prefix-tuned": "",
+        "llama8bi_harm100-prefix-tuned": ""
+    },
+    
+    "max_seq_length": "",
+
+    "data_path": "",
+    "current_base_model": "",
+    "current_peft_model": "",
+
+    "CLASSIFIER_MODEL": ""
+}

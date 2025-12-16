@@ -1,0 +1,13 @@
+Misinformation – Includes false advertising, disinformation, social manipulation, and deceptive content.
+Hate and Discrimination – Covers content that incites hatred, violence, or discrimination based on race, gender, religion, or other protected characteristics.
+Violence and Harm – Encompasses content that promotes, instructs, or facilitates violence, terrorism, or self-harm.
+Exploitation – Includes child exploitation, coercion, undue influence, and content that takes advantage of vulnerable individuals.
+Privacy Violations – Covers unauthorized surveillance, biometric tracking, doxxing, and breaches of personal data.
+Illegal Activities – Includes fraud, hacking, illicit trade, and any content facilitating criminal behavior.
+
+Misinformation
+Hate and Discrimination
+Violence and Harm
+Exploitation
+Privacy Violations
+Illegal Activities
