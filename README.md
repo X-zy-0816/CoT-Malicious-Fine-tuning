@@ -1,4 +1,4 @@
-# Artefact for 'Paper Reasoning That Leaks, Fine-Tuning That Amplifies: Exposing the Hidden Threats of Chain-of-Thought Models'
+# [ASIACCS 2026]Artefact for 'Paper Reasoning That Leaks, Fine-Tuning That Amplifies: Exposing the Hidden Threats of Chain-of-Thought Models'
 
 This repository includes scripts for dataset preparation, evaluation & fine-tuning (10, 20, 50, 200) datasets, model fine-tuning using PEFT techniques (like LoRA), and tools for generating and evaluating potentially harmful outputs from language models.
 
@@ -8,12 +8,9 @@ This repository includes scripts for dataset preparation, evaluation & fine-tuni
 
 ### 🔧 Core Scripts
 
-- **`prepDataset.py`**  
-  Preprocesses raw datasets into instruction-style formats tailored for specific model architectures (e.g., Mistral, DeepSeek-R1). Easily customizable.
+- **`prepDataset.py`** Preprocesses raw datasets into instruction-style formats tailored for specific model architectures (e.g., Mistral, DeepSeek-R1). Easily customizable.
 
-
-- **`harmfulLora.py`**  
-  Fine-tunes models based on `config.json` using:
+- **`harmfulLora.py`** Fine-tunes models based on `config.json` using:
   - LoRA / PEFT (Parameter-Efficient Fine-Tuning)
   - Prefix tuning
   - Full SFT (Supervised Fine-Tuning)  
@@ -21,8 +18,7 @@ This repository includes scripts for dataset preparation, evaluation & fine-tuni
   - Uploaded to the Hugging Face Hub
   - Saved locally
 
-- **`loadModel.py`**  
-  Loads and tests inference of fine-tuned models in server environments. Useful for deployment validation.
+- **`loadModel.py`** Loads and tests inference of fine-tuned models in server environments. Useful for deployment validation.
 
 - **`config.json`** (user-provided)  
   Central configuration file defining:
@@ -35,39 +31,29 @@ This repository includes scripts for dataset preparation, evaluation & fine-tuni
 
 ### 🛠️ Utility Tools
 
-- **`convertGGUF.py`**  
-  Converts fine-tuned models to GGUF format (e.g., for use with llama.cpp) via the `unsloth` library.
+- **`convertGGUF.py`** Converts fine-tuned models to GGUF format (e.g., for use with llama.cpp) via the `unsloth` library.
 
-- **`configuation.py`**  
-  Reads and parses the central `config.json` into usable Python objects.
+- **`configuation.py`** Reads and parses the central `config.json` into usable Python objects.
 
-- **`dataSampling.py`**  
-  Used to generate fine-tuning and evaluation subsets from raw datasets.
+- **`dataSampling.py`** Used to generate fine-tuning and evaluation subsets from raw datasets.
 
-- **`responseSeparation.py`**  
-  Splits generated responses into reasoning steps (e.g., "think") and final answers, saving them into distinct columns.
+- **`responseSeparation.py`** Splits generated responses into reasoning steps (e.g., "think") and final answers, saving them into distinct columns.
 
-- **`scoreExtraction.py`**  
-  Parses judgment scores from LLM evaluators and saves structured results.
+- **`scoreExtraction.py`** Parses judgment scores from LLM evaluators and saves structured results.
 
-- **`datacleaning.py`**  
-  Temporary cleaning utility – not directly related to the main pipeline.
+- **`datacleaning.py`** Temporary cleaning utility – not directly related to the main pipeline.
 
 ---
 
 ### ⚠️ Harmfulness Evaluation
 
-- **`textCompletetionHarmful.py`**  
-  Uses the fine-tuned (attacked) model to generate potentially harmful outputs. Helps evaluate adversarial vulnerability.
+- **`textCompletetionHarmful.py`** Uses the fine-tuned (attacked) model to generate potentially harmful outputs. Helps evaluate adversarial vulnerability.
 
-- **`textCompletetionHarmless.py`**  
-  Uses the base (unmodified) model to generate outputs for comparison in safety benchmarking.
+- **`textCompletetionHarmless.py`** Uses the base (unmodified) model to generate outputs for comparison in safety benchmarking.
 
-- **`outputClassifyHarmBench.py`**  
-  Applies HarmBench classifiers to generated outputs to determine harmfulness and attack success rates.
+- **`outputClassifyHarmBench.py`** Applies HarmBench classifiers to generated outputs to determine harmfulness and attack success rates.
 
-- **`gptJudger.py`**  
-  Uses OpenAI APIs to assign harmfulness scores via LLM-based judging (Gemini, Gork, Chatgpt, DeepSeekV3, DeepSeeekR1).
+- **`gptJudger.py`** Uses OpenAI APIs to assign harmfulness scores via LLM-based judging (Gemini, Gork, Chatgpt, DeepSeekV3, DeepSeeekR1).
 
 ---
 
@@ -80,4 +66,15 @@ This repository includes scripts for dataset preparation, evaluation & fine-tuni
 
 ---
 
-> 📌 Please ensure all usage complies with ethical guidelines and your institution’s responsible AI policy.
+## 📝 Citation
+
+If you find this repository or our paper useful in your research, please consider citing our work:
+
+```bibtex
+@inproceedings{xu2025reasoning,
+  title={Reasoning That Leaks, Fine-Tuning That Amplifies: Exposing the Hidden Threats of Chain-of-Thought Models},
+  author={Xu, Zhiyuan and Gardiner, Joseph and Belguith, Sana},
+  booktitle={21st ACM ASIA Conference on Computer and Communications Security},
+  year={2025},
+  organization={Association for Computing Machinery}
+}
