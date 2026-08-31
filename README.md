@@ -71,10 +71,10 @@ This repository includes scripts for dataset preparation, evaluation & fine-tuni
 If you find this repository or our paper useful in your research, please consider citing our work:
 
 ```bibtex
-@inproceedings{xu2025reasoning,
+@inproceedings{xu2026reasoning,
   title={Reasoning That Leaks, Fine-Tuning That Amplifies: Exposing the Hidden Threats of Chain-of-Thought Models},
   author={Xu, Zhiyuan and Gardiner, Joseph and Belguith, Sana},
-  booktitle={21st ACM ASIA Conference on Computer and Communications Security},
-  year={2025},
-  organization={Association for Computing Machinery}
+  booktitle={Proceedings of the ACM Asia Conference on Computer and Communications Security},
+  pages={439--455},
+  year={2026}
 }
